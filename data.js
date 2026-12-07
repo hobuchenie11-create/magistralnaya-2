@@ -185,6 +185,14 @@ window.DOMOVED = {
       balance: 317515.16,
       balanceDate: "2026-10-31",
       debt: 467155.64
+    },
+    {
+      period: "2026-11",
+      paid: 62052.42,
+      interest: 1216.27,
+      balance: 380783.85,
+      balanceDate: "2026-11-30",
+      debt: 468230.53
     }
   ],
 
